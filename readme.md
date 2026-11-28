@@ -4,9 +4,9 @@ Click [here](https://jzjerry.github.io/about/) to learn more about me!
 
 ## ✨Fancy Stuffs✨
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C799%20hrs%2050%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C800%20hrs%2010%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-64%20hrs%2011%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-65%20hrs%2018%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-11-blue?style=flat)
 
@@ -37,15 +37,15 @@ Sunday                   308 commits         ██░░░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    2 hrs 3 mins        ███████████████████░░░░░░   77.35 % 
-Markdown                 25 mins             ████░░░░░░░░░░░░░░░░░░░░░   16.20 % 
+Other                    2 hrs 3 mins        ███████████████████░░░░░░   77.40 % 
+Markdown                 25 mins             ████░░░░░░░░░░░░░░░░░░░░░   16.21 % 
 V                        5 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.21 % 
 Python                   2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.67 % 
-SystemVerilog            2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.43 % 
+SystemVerilog            2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.44 % 
 
 🔥 Editors: 
-Antigravity CLI          1 hr 40 mins        ████████████████░░░░░░░░░   62.43 % 
-VS Code                  1 hr                █████████░░░░░░░░░░░░░░░░   37.57 % 
+Antigravity CLI          1 hr 40 mins        ████████████████░░░░░░░░░   62.47 % 
+VS Code                  1 hr                █████████░░░░░░░░░░░░░░░░   37.53 % 
 
 💻 Operating System: 
 Linux                    2 hrs 40 mins       █████████████████████████   100.00 % 
@@ -54,7 +54,7 @@ Linux                    2 hrs 40 mins       ███████████�
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 2 hrs 20 mins (87.84%)
+⏱ AI Coding Time: 2 hrs 20 mins (87.9%)
 
 ✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
 
@@ -86,5 +86,5 @@ Shell                    1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 28/11/2026 01:35:15 UTC
+ Last Updated on 28/11/2026 23:52:41 UTC
 <!--END_SECTION:waka-->

@@ -37,25 +37,25 @@ Sunday                   333 commits         ██░░░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    1 hr 46 mins        ██████░░░░░░░░░░░░░░░░░░░   24.36 % 
-Python                   1 hr 26 mins        █████░░░░░░░░░░░░░░░░░░░░   19.72 % 
-Markdown                 1 hr 17 mins        ████░░░░░░░░░░░░░░░░░░░░░   17.65 % 
-Scala                    52 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.96 % 
-C                        28 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.47 % 
+Other                    1 hr 46 mins        ██████░░░░░░░░░░░░░░░░░░░   24.91 % 
+Python                   1 hr 26 mins        █████░░░░░░░░░░░░░░░░░░░░   20.16 % 
+Markdown                 1 hr 17 mins        █████░░░░░░░░░░░░░░░░░░░░   18.04 % 
+Scala                    52 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.23 % 
+C                        28 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.61 % 
 
 🔥 Editors: 
-VS Code                  4 hrs 33 mins       ████████████████░░░░░░░░░   62.71 % 
-Antigravity CLI          2 hrs 40 mins       █████████░░░░░░░░░░░░░░░░   36.78 % 
-Codex CLI                2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.51 % 
+VS Code                  4 hrs 24 mins       ███████████████░░░░░░░░░░   61.87 % 
+Antigravity CLI          2 hrs 40 mins       █████████░░░░░░░░░░░░░░░░   37.61 % 
+Codex CLI                2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.52 % 
 
 💻 Operating System: 
-Linux                    7 hrs 16 mins       █████████████████████████   100.00 % 
+Linux                    7 hrs 7 mins        █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 5 hrs 19 mins (73.14%)
+⏱ AI Coding Time: 5 hrs 19 mins (74.78%)
 
 ✍️ 0 lines written by AI, 176 lines written by hand (0.0% AI-written)
 
@@ -88,5 +88,5 @@ Shell                    1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 12/12/2026 09:51:50 UTC
+ Last Updated on 13/12/2026 07:42:24 UTC
 <!--END_SECTION:waka-->

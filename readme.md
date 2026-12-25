@@ -4,7 +4,7 @@ Click [here](https://jzjerry.github.io/about/) to learn more about me!
 
 ## ✨Fancy Stuffs✨
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C822%20hrs%2027%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C822%20hrs%2045%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-88%20hrs%2014%20mins-blue?style=flat)
 
@@ -37,35 +37,35 @@ Sunday                   333 commits         ██░░░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-JSON                     1 hr 48 mins        ████████░░░░░░░░░░░░░░░░░   31.40 % 
-Bash                     1 hr 44 mins        ████████░░░░░░░░░░░░░░░░░   30.40 % 
-Other                    1 hr 8 mins         █████░░░░░░░░░░░░░░░░░░░░   19.78 % 
-Markdown                 30 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.77 % 
-C                        18 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.34 % 
+Bash                     1 hr 44 mins        ██████████░░░░░░░░░░░░░░░   38.18 % 
+JSON                     58 mins             █████░░░░░░░░░░░░░░░░░░░░   21.44 % 
+Other                    38 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.93 % 
+Markdown                 35 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.79 % 
+C                        18 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.93 % 
 
 🔥 Editors: 
-VS Code                  4 hrs 28 mins       ████████████████████░░░░░   78.18 % 
-Antigravity CLI          1 hr 1 min          ████░░░░░░░░░░░░░░░░░░░░░   17.88 % 
-Antigravity              12 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.53 % 
-Codex Exec               1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.41 % 
+VS Code                  3 hrs 49 mins       █████████████████████░░░░   83.59 % 
+Antigravity CLI          31 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.45 % 
+Antigravity              12 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.43 % 
+Codex Exec               1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.51 % 
 Codex Vscode             0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 % 
 
 💻 Operating System: 
-Linux                    5 hrs 44 mins       █████████████████████████   100.00 % 
+Linux                    4 hrs 33 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 2 hrs 16 mins (39.77%)
+⏱ AI Coding Time: 1 hr 46 mins (38.95%)
 
-✍️ 0 lines written by AI, 189 lines written by hand (0.0% AI-written)
+✍️ 0 lines written by AI, 226 lines written by hand (0.0% AI-written)
 
 🔤 94,144 Input Tokens, 5,691 Output Tokens
 
 💵 $3.97 Estimated AI Cost This Week
 
-🧠 20 AI Sessions, 51 AI Prompts
+🧠 19 AI Sessions, 44 AI Prompts
 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
@@ -74,8 +74,8 @@ Codex-Exec               0 lines             ░░░░░░░░░░░�
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
-📄 Detailed Prompter — average 685 characters per prompt
-🔁 Iterative Prompter — average 3 prompts per session
+📄 Detailed Prompter — average 583 characters per prompt
+🔁 Iterative Prompter — average 2 prompts per session
 🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
 
@@ -92,5 +92,5 @@ Shell                    1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 24/12/2026 23:11:24 UTC
+ Last Updated on 25/12/2026 23:09:38 UTC
 <!--END_SECTION:waka-->

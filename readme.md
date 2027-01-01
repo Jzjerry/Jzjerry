@@ -14,20 +14,20 @@ Click [here](https://jzjerry.github.io/about/) to learn more about me!
 
 ```text
 🌞 Morning                69 commits          ░░░░░░░░░░░░░░░░░░░░░░░░░   01.27 % 
-🌆 Daytime                3017 commits        ██████████████░░░░░░░░░░░   55.40 % 
-🌃 Evening                2277 commits        ██████████░░░░░░░░░░░░░░░   41.81 % 
+🌆 Daytime                3020 commits        ██████████████░░░░░░░░░░░   55.40 % 
+🌃 Evening                2279 commits        ██████████░░░░░░░░░░░░░░░   41.81 % 
 🌙 Night                  83 commits          ░░░░░░░░░░░░░░░░░░░░░░░░░   01.52 % 
 ```
 📅 **I'm Most Productive on Monday** 
 
 ```text
-Monday                   1116 commits        █████░░░░░░░░░░░░░░░░░░░░   20.49 % 
-Tuesday                  1069 commits        █████░░░░░░░░░░░░░░░░░░░░   19.63 % 
-Wednesday                1113 commits        █████░░░░░░░░░░░░░░░░░░░░   20.44 % 
-Thursday                 770 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.14 % 
-Friday                   762 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.99 % 
-Saturday                 249 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   04.57 % 
-Sunday                   367 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.74 % 
+Monday                   1117 commits        █████░░░░░░░░░░░░░░░░░░░░   20.49 % 
+Tuesday                  1070 commits        █████░░░░░░░░░░░░░░░░░░░░   19.63 % 
+Wednesday                1114 commits        █████░░░░░░░░░░░░░░░░░░░░   20.44 % 
+Thursday                 770 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.13 % 
+Friday                   763 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.00 % 
+Saturday                 250 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   04.59 % 
+Sunday                   367 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.73 % 
 ```
 
 
@@ -37,38 +37,40 @@ Sunday                   367 commits         ██░░░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-JSON                     1 hr 38 mins        ████████████░░░░░░░░░░░░░   49.05 % 
-Markdown                 52 mins             ██████░░░░░░░░░░░░░░░░░░░   25.95 % 
-Other                    29 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.71 % 
-Bash                     10 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.18 % 
-TeX                      4 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.32 % 
+JSON                     2 hrs 23 mins       ████████████░░░░░░░░░░░░░   46.92 % 
+Other                    1 hr 6 mins         █████░░░░░░░░░░░░░░░░░░░░   21.75 % 
+Markdown                 49 mins             ████░░░░░░░░░░░░░░░░░░░░░   16.26 % 
+YAML                     14 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.70 % 
+CSV                      13 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.51 % 
 
 🔥 Editors: 
-VS Code                  2 hrs 49 mins       █████████████████████░░░░   84.46 % 
-Antigravity              20 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.29 % 
-Antigravity CLI          10 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.25 % 
+VS Code                  4 hrs 18 mins       █████████████████████░░░░   84.38 % 
+Antigravity CLI          39 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.81 % 
+Antigravity              8 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.82 % 
 
 💻 Operating System: 
-Linux                    3 hrs 21 mins       █████████████████████████   100.00 % 
+Linux                    5 hrs 6 mins        █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 1 hr 38 mins (49.17%)
+⏱ AI Coding Time: 3 hrs 21 mins (65.56%)
 
-✍️ 0 lines written by AI, 99 lines written by hand (0.0% AI-written)
+✍️ 0 lines written by AI, 117 lines written by hand (0.0% AI-written)
 
-🔤 0 Input Tokens, 0 Output Tokens
+🔤 2,474 Input Tokens, 890 Output Tokens
 
-💵 $0.00 Estimated AI Cost This Week
+💵 $0.02 Estimated AI Cost This Week
 
-🧠 3 AI Sessions, 18 AI Prompts
+🧠 5 AI Sessions, 35 AI Prompts
+
+Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
-📝 Concise Prompter — average 50 characters per prompt
-🔁 Iterative Prompter — average 6 prompts per session
+📝 Concise Prompter — average 45 characters per prompt
+🔁 Iterative Prompter — average 7 prompts per session
 🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
 
@@ -85,5 +87,5 @@ Shell                    1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 31/12/2026 23:51:22 UTC
+ Last Updated on 01/01/2027 23:59:48 UTC
 <!--END_SECTION:waka-->
